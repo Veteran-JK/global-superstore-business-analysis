@@ -5,6 +5,7 @@ SHOW TABLES;
 DESCRIBE Global_Superstore;
 
 
+SELECT * FROM supermarket s ;
 SELECT * FROM Global_Superstore gs;
 
 
@@ -20,6 +21,10 @@ SELECT
 COUNT(*) AS MissingValues
 FROM Global_Superstore
 WHERE `Sales` IS NULL;
+
+SELECT DISTINCT Discount
+FROM Global_Superstore
+ORDER BY Discount;
 
 SELECT
 COUNT(*) AS Missingvalues
