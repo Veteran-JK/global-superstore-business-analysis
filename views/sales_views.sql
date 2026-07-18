@@ -19,11 +19,13 @@ SELECT `City`, SUM(`Sales`) total_city_sales, SUM(`Profit`) total_city_profits, 
 FROM Global_Superstore
 GROUP BY City;
 
+DROP VIEW IF EXISTS vw_category_performance;
 CREATE  VIEW vw_category_performance AS
 SELECT `Category`, SUM(`Sales`) total_category_sales, SUM(`Profit`) total_category_profits, COUNT(DISTINCT `Customer ID`) total_category_customers,COUNT(DISTINCT `ORDER ID`) total_category_orders
 FROM Global_Superstore
 GROUP BY Category;
 
+DROP VIEW IF EXISTS vw_subcategory_performance;
 CREATE VIEW vw_subcategory_performance AS
 SELECT `Sub-Category`, SUM(`Sales`) total_sub_category_sales, SUM(`Profit`) total_sub_category_profits, COUNT(DISTINCT `Customer ID`) total_sub_category_customers,COUNT(DISTINCT `ORDER ID`) total_sub_category_orders
 FROM Global_Superstore

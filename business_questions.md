@@ -8,3 +8,7 @@
  #Which markets contribute the highest percentage of sales?
  #Which product categories generate the most revenue?
  #Which sub-categories generate the most revenue?
+
+
+ #Customer Analysis
+ 
